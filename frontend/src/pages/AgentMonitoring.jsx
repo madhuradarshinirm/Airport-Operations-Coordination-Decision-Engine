@@ -18,7 +18,7 @@ const agents = [
   {
     name: "Analysis Agent",
     description: "Evaluates operational risks and disruptions.",
-    status: "Planned",
+    status: "Implemented",
     icon: Activity,
   },
   {

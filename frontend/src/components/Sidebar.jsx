@@ -23,6 +23,7 @@ const menuItems = [
   { label: "Staff Allocation", icon: Users, path: "/staff" },
   { label: "AI Decisions", icon: BrainCircuit, path: "/ai-decisions" },
   { label: "Agent Monitoring", icon: Activity, path: "/agent-monitoring" },
+  { label: "Analysis Agent", icon: Activity, path: "/analysis-agent" },
 ];
 
 const actionProposalMenuItem = {

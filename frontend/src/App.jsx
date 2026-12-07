@@ -21,6 +21,7 @@ import Resources from "./pages/Resources";
 import Staff from "./pages/Staff";
 import AIDecisions from "./pages/AIDecisions";
 import AgentMonitoring from "./pages/AgentMonitoring";
+import AnalysisAgent from "./pages/AnalysisAgent";
 import ResourceManagement from "./pages/ResourceManagement";
 import UserManagement from "./pages/UserManagement";
 
@@ -276,6 +277,11 @@ function ProtectedLayout() {
               <Route
                 path="/agent-monitoring"
                 element={<AgentMonitoring />}
+              />
+
+              <Route
+                path="/analysis-agent"
+                element={<AnalysisAgent />}
               />
 
               <Route
